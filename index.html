@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mar. Gastronomia</title>
+    <link rel="stylesheet" href="style.css">
+
+    <meta property="og:title" content="Mar. Gastronomia">
+    <meta property="og:image" content="https://example.com/og-image.jpg">
+    <meta property="og:description" content="O melhor da Gastronomia do Mar.">
+</head>
+<body>
+   
+    <!--cabeçalho / navbar-->
+    <header class="cabeçalho">
+        <div class="container nav-container">
+            <a href="#" class="logo">Mar. Gastronomia</a>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Sobre</a></li>
+                    <li><a href="#">Cardápio</a></li>
+                    <li><a href="#">Contato</a></li>
+                </ul>
+            </nav>
+            <a href="Reservas" class="btn btn-primary nav-btn">Reservas</a>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir Menu">
+                <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Boas-vindas-->
+    <section id="inicio" class="hero">
+       <div class="hero-overlay"></div> 
+       <div class="container hero-content">
+        <h1>O melhor da Gastronomia do Mar.</h1>
+        <p>Desfrute de uma experiência gastronômica única, com os melhores pratos do mar preparados com ingredientes frescos e de qualidade.</p>
+        <div class="hero-buttons">
+            <a href="cardapio" class="btn btn-primary">Ver Cardápio</a>
+            <a href="reservas" class="btn btn-outline">Fazer Reserva</a>
+        </div>
+       </div>
+    </section>
+
+    <!-- Sobre nós-->
+    <section id="cardapio" class="section cardapio" >
+        <div class="container">
+            <div class="section-titulo">
+                <span class="subtitulo">Especialidades</span>
+                <h2>Destaques do nosso Cardápio</h2>
+            </div>
+
+            <!-- Filtros do Cardápio-->
+            <div class="cardapio-filtros">
+                <button class="filtro-btn ativo" data-categoria="todos">Todos</button>
+                <button class="filtro-btn" data-categoria="entradas">Entradas</button>
+                <button class="filtro-btn" data-categoria="pratos-principais">Principais</button>
+                <button class="filtro-btn" data-categoria="sobremesas">Sobremesas</button>
+                <button class="filtro-btn" data-categoria="bebidas">Bebidas</button>
+            </div> 
+
+            <!-- Grid de Pratos -->
+            <div class="cardapio-grid">
+                <!--Prato 1-->
+                <div class="card-prato" data-categoria="pratos">
+                    <img src="./Imagens/prato-atum.png" alt="Atum do Porto">
+                    <div class="card-body">
+                        <div class="card-cabeçalho-prato">
+                            <h3>Atum do Porto</h3>
+                        </div>
+                        <p>Atum fresco grelhado servido com mini legumes da estação, redução de Wasabi e Aioli da casa.</p>
+                    </div>
+                </div>
+
+                <!--Prato 2-->
+                <div class="card-prato" data-categoria="pratos">
+                    <img src="./Imagens/prato-salmao.png" alt="Salmão Grelhado">
+                    <div class="card-body">
+                        <div class="card-cabeçalho-prato">
+                            <h3>Salmão Grelhado</h3>
+                        </div>
+                        <p>Salmão fresco grelhado com molho de limão e ervas finas, acompanhado de vegetais da estação.</p>
+                    </div>
+                </div>
+
+                <!--Prato 3-->
+                <div class="card-prato" data-categoria="pratos">
+                    <img src="./Imagens/prato-risoto-vieira.png" alt="Risoto de Vieira">
+                    <div class="card-body">
+                        <div class="card-cabeçalho-prato">
+                            <h3>Risoto de Vieira</h3>
+                        </div>
+                        <p>Risoto cremoso com vieiras frescas, finalizado com parmesão e toque de limão siciliano.</p>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    </section>
+
+    <!--seção reservas-->
+    <section id="reserva" class="section reserva">
+        <div class="container">
+            <div class="reserva-box">
+                <div class="section-titulo">
+                    <pan class="subtitulo">Faça sua reserva</span>
+                    <h2>Reserve sua mesa</h2>
+                </div>
+                <form id="form-reserva" class="form-reserva">
+                    <div class="form-group">
+                        <input type="text" id="nome" name="nome" placeholder="Nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="telefone" name="telefone" placeholder="Telefone / Whatsapp" required>
+                    </div>
+                    <div class="form-group grid-3-form">
+                        <input type="date" id="data" required>
+                        <input type="time" id="hora" required>
+                        <select id="pessoas" required>
+                            <option value="">Pessoas</option>
+                            <option value="1">1pessoa</option>
+                            <option value="2">2pessoas</option>
+                            <option value="3">3pessoas</option>
+                            <option value="4">4pessoas</option>
+                            <option value="6">6+ pessoas</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Reservar</button>
+                </form>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+     <footer id="contato" class="footer">
+        <div class="container grid-3">
+            <div class="footer-col">
+                <h3><span>Mar. Gastronomia</span></h3>
+                <p>Sua experiência gastronômica em Porto de Galinhas</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Horário de funcionamento</h3>
+                <p>Terça a Quinta das 17h às 22h</p>
+                <p>Sexta a Domingo das 12h às 23h</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contato e Localização</h3>
+                <p><i class="fa-solid fa-location-dot"></i>Rua das Sombrinhas, 1025 - Porto de Galinhas</p>
+                <p><i class="fa-solid fa-phone"></i>(81) 9 9999-9999</p>
+                <p><i class="fa-solid fa-envelope"></i>contato@margastronomia.com</p>
+        </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mar. Gastronomia. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
